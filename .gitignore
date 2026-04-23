@@ -1,0 +1,10 @@
+.gradle/
+.gradle-dist/
+build/
+.tools/
+
+run/
+out/
+*.log
+*.tmp
+*.bak

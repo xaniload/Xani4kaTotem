@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "com.xani4ka.totem.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "GameOptionsAccessor",
+    "MinecraftClientAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

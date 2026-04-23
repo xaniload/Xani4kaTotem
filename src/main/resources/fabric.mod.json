@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "xani4ka_totem",
+  "version": "${version}",
+  "name": "Xani4ka Totem",
+  "description": "Client Fabric mod for quickly switching custom totem textures and sounds through Mod Menu.",
+  "authors": [
+    "OpenAI Codex"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.xani4ka.totem.Xani4kaTotemClient"
+    ],
+    "modmenu": [
+      "com.xani4ka.totem.integration.ModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    "xani4ka_totem.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*",
+    "modmenu": ">=17.0.0-beta.1"
+  }
+}
